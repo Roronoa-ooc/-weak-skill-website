@@ -1,0 +1,1140 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Explore Valoria, Sylvaris and Khardun: the three kingdoms of Earthia, their people, cultures and important figures."
+    />
+    <meta name="theme-color" content="#101722" />
+    <title>The Three Kingdoms | The Weak Skill That Broke the World</title>
+    <link
+      rel="icon"
+      href="../sec/images/branding/favicon.ico"
+      type="image/x-icon"
+    />
+    <link rel="stylesheet" href="../sec/css/style.css" />
+    <link rel="stylesheet" href="../sec/css/kingdoms.css" />
+    <script src="../sec/js/main.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <a
+        class="header-brand"
+        href="../index.html"
+        aria-label="The Weak Skill That Broke the World home"
+      >
+        <img
+          class="site-emblem"
+          src="../sec/images/branding/site-emblem.png"
+          alt=""
+        />
+        <span class="wordmark wordmark-nav"
+          ><span class="wordmark-main">THE WEAK SKILL</span
+          ><span class="wordmark-sub">THAT BROKE THE WORLD</span></span
+        >
+      </a>
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-label="Open navigation"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+      >
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="../index.html">Home</a><a href="world.html">The World</a
+        ><a class="active" href="kingdoms.html" aria-current="page">Kingdoms</a
+        ><a href="skills.html">Skills</a><a href="characters.html">Characters</a
+        ><a href="lore.html">Lore</a>
+      </nav>
+    </header>
+
+    <main class="kingdoms-page">
+      <section class="kingdoms-hero" aria-labelledby="kingdoms-title">
+        <div class="kingdoms-hero-shade"></div>
+        <div class="kingdoms-hero-content">
+          <p class="eyebrow">THE ROYAL ARCHIVES OF EARTHIA</p>
+          <h1 id="kingdoms-title">The Three Kingdoms</h1>
+          <span class="ornament" aria-hidden="true">✦</span>
+          <p>Three realms. Three different ways of seeing the future.</p>
+          <a class="button button-gold" href="#kingdom-selection"
+            >Choose a Kingdom <span aria-hidden="true">↓</span></a
+          >
+        </div>
+      </section>
+
+      <section
+        class="kingdom-introduction section-shell"
+        aria-labelledby="kingdom-intro-title"
+      >
+        <div class="section-heading">
+          <p class="eyebrow">THREE POWERS, DISTINCT INTERESTS</p>
+          <h2 id="kingdom-intro-title">A Continent of Different Ambitions</h2>
+          <span class="ornament" aria-hidden="true">✦</span>
+        </div>
+        <p>
+          Valoria, Sylvaris and Khardun each carry their own identity,
+          priorities and expectations. Their cultures, political interests and
+          economies shape how they approach the arrival of the summoned
+          heroes—and what they hope those heroes might mean for their kingdoms.
+        </p>
+      </section>
+
+      <section
+        class="kingdom-selection-section section-band"
+        id="kingdom-selection"
+        aria-labelledby="selection-title"
+      >
+        <div class="section-heading">
+          <p class="eyebrow">SELECT A REALM</p>
+          <h2 id="selection-title">Explore the Kingdoms</h2>
+          <p>
+            Choose a kingdom to open its archive. Each realm has its own
+            colours, character and point of view.
+          </p>
+          <span class="ornament" aria-hidden="true">✦</span>
+        </div>
+        <div
+          class="kingdom-selector"
+          role="tablist"
+          aria-label="Select a kingdom"
+        >
+          <button
+            class="kingdom-choice valoria-choice is-active"
+            id="tab-valoria"
+            type="button"
+            role="tab"
+            aria-selected="true"
+            aria-controls="panel-valoria"
+            data-kingdom="valoria"
+          >
+            <img
+              src="../sec/images/kingdoms/valoria/valoria.png"
+              alt=""
+              loading="lazy"
+            />
+            <span class="choice-shade"></span
+            ><span class="choice-copy"
+              ><span class="choice-kicker">THE HUMAN KINGDOM</span
+              ><span class="choice-name">Valoria</span
+              ><span class="choice-action"
+                >Open kingdom archive <span aria-hidden="true">→</span></span
+              ></span
+            >
+          </button>
+          <button
+            class="kingdom-choice sylvaris-choice"
+            id="tab-sylvaris"
+            type="button"
+            role="tab"
+            aria-selected="false"
+            aria-controls="panel-sylvaris"
+            data-kingdom="sylvaris"
+            tabindex="-1"
+          >
+            <img
+              src="../sec/images/kingdoms/sylvaris/sylvaris.png"
+              alt=""
+              loading="lazy"
+            />
+            <span class="choice-shade"></span
+            ><span class="choice-copy"
+              ><span class="choice-kicker">THE ELVEN KINGDOM</span
+              ><span class="choice-name">Sylvaris</span
+              ><span class="choice-action"
+                >Open kingdom archive <span aria-hidden="true">→</span></span
+              ></span
+            >
+          </button>
+          <button
+            class="kingdom-choice khardun-choice"
+            id="tab-khardun"
+            type="button"
+            role="tab"
+            aria-selected="false"
+            aria-controls="panel-khardun"
+            data-kingdom="khardun"
+            tabindex="-1"
+          >
+            <img
+              src="../sec/images/kingdoms/khardun/khardun.png"
+              alt=""
+              loading="lazy"
+            />
+            <span class="choice-shade"></span
+            ><span class="choice-copy"
+              ><span class="choice-kicker">THE DWARVEN KINGDOM</span
+              ><span class="choice-name">Khardun</span
+              ><span class="choice-action"
+                >Open kingdom archive <span aria-hidden="true">→</span></span
+              ></span
+            >
+          </button>
+        </div>
+        <p class="selection-hint" aria-live="polite">
+          Currently viewing: <strong id="selected-kingdom-name">Valoria</strong>
+        </p>
+      </section>
+
+      <!-- VALORIA -->
+      <article
+        class="kingdom-panel valoria-theme is-visible"
+        id="panel-valoria"
+        role="tabpanel"
+        aria-labelledby="tab-valoria"
+        tabindex="0"
+        data-panel="valoria"
+      >
+        <header class="kingdom-panel-header">
+          <div class="kingdom-panel-heading">
+            <p class="eyebrow">THE HUMAN KINGDOM</p>
+            <h2>Valoria</h2>
+            <p class="kingdom-motto">Pride. Order. Victory.</p>
+          </div>
+          <div class="kingdom-identity">
+            <span class="identity-label">PEOPLE</span><strong>Humans</strong
+            ><span class="identity-divider"></span
+            ><span class="identity-label">CAPITAL</span
+            ><strong>Highcrown</strong>
+          </div>
+        </header>
+
+        <section
+          class="kingdom-section kingdom-overview"
+          aria-labelledby="valoria-overview-title"
+        >
+          <div class="overview-copy">
+            <p class="eyebrow">01 / KINGDOM OVERVIEW</p>
+            <h3 id="valoria-overview-title">A Kingdom Built on Prestige</h3>
+            <p>
+              Valoria is proud, structured and ambitious. Victory, strength and
+              order carry great importance, as does the standing of the kingdom
+              itself. Its people place considerable weight on hierarchy and on
+              the image Valoria presents to the world.
+            </p>
+            <p>
+              Royal blue, gold and white stone define its visual identity: a
+              realm whose sense of itself is closely tied to national pride and
+              the appearance of strength.
+            </p>
+          </div>
+          <figure class="kingdom-map-frame">
+            <figcaption>
+              <span>THE REALM OF VALORIA</span><span>02 / MAP</span>
+            </figcaption>
+            <img
+              src="../sec/images/maps/valoria-map.png"
+              alt="Map of Valoria"
+              loading="lazy"
+            />
+          </figure>
+        </section>
+
+        <section
+          class="kingdom-section"
+          aria-labelledby="valoria-settlements-title"
+        >
+          <div class="section-title-row">
+            <div>
+              <p class="eyebrow">03 / SETTLEMENTS</p>
+              <h3 id="valoria-settlements-title">Capital and Major Cities</h3>
+            </div>
+            <span class="section-mark" aria-hidden="true">I</span>
+          </div>
+          <p class="section-lead">
+            The named settlements of Valoria, with Highcrown at the heart of the
+            kingdom.
+          </p>
+          <div class="settlement-list">
+            <span class="settlement-chip capital-chip"
+              ><small>CAPITAL</small>Highcrown</span
+            ><span class="settlement-chip">Marrow Bay</span
+            ><span class="settlement-chip">Ironwatch</span
+            ><span class="settlement-chip">Millford</span
+            ><span class="settlement-chip">Harrowfield</span
+            ><span class="settlement-chip">Eastcliff</span
+            ><span class="settlement-chip">Bannerfall</span>
+          </div>
+        </section>
+
+        <section
+          class="kingdom-section ruler-section"
+          aria-labelledby="valoria-government-title"
+        >
+          <div class="section-title-row">
+            <div>
+              <p class="eyebrow">04 / RULER AND GOVERNMENT</p>
+              <h3 id="valoria-government-title">The Crown of Valoria</h3>
+            </div>
+            <span class="section-mark" aria-hidden="true">II</span>
+          </div>
+          <div class="ruler-feature">
+            <img
+              src="../sec/images/characters/rulers/Aldric.png"
+              alt="King Aldric Vael"
+              loading="lazy"
+            />
+            <div>
+              <span class="role-label">KING OF VALORIA</span>
+              <h4>King Aldric Vael</h4>
+              <p>
+                Valoria is ruled by King Aldric Vael, a polished and
+                image-conscious monarch. His presentation reflects a kingdom
+                that places considerable importance on prestige, hierarchy and
+                the appearance of strength.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section
+          class="kingdom-section"
+          aria-labelledby="valoria-culture-title"
+        >
+          <div class="section-title-row">
+            <div>
+              <p class="eyebrow">05 / CULTURE AND DAILY LIFE</p>
+              <h3 id="valoria-culture-title">Customs and Daily Life</h3>
+            </div>
+            <span class="section-mark" aria-hidden="true">III</span>
+          </div>
+          <div class="culture-layout">
+            <div class="culture-copy">
+              <p>
+                Hierarchy and the image of the kingdom carry weight in Valorian
+                life. Pride, order and the pursuit of victory are central to its
+                identity.
+              </p>
+              <p>
+                Bread, roast meat and ale are common elements of Valoria's food
+                culture.
+              </p>
+            </div>
+            <div class="culture-note">
+              <span class="note-symbol" aria-hidden="true">✦</span
+              ><span class="note-label">AT THE TABLE</span
+              ><strong>Bread · Roast meat · Ale</strong
+              ><span class="note-caption"
+                >Common elements of Valorian food culture</span
+              >
+            </div>
+          </div>
+        </section>
+
+        <section
+          class="kingdom-section economy-section"
+          aria-labelledby="valoria-economy-title"
+        >
+          <div class="section-title-row">
+            <div>
+              <p class="eyebrow">06 / ECONOMY AND CURRENCY</p>
+              <h3 id="valoria-economy-title">Gold Crowns</h3>
+            </div>
+            <span class="section-mark" aria-hidden="true">IV</span>
+          </div>
+          <p class="section-lead">
+            Valoria's established currency is the gold crown.
+          </p>
+          <div class="currency-display">
+            <span class="currency-symbol" aria-hidden="true">♛</span>
+            <div>
+              <span class="identity-label">CURRENCY</span
+              ><strong>Gold crowns</strong>
+            </div>
+          </div>
+        </section>
+
+        <section
+          class="kingdom-section heroes-section"
+          aria-labelledby="valoria-heroes-title"
+        >
+          <div class="section-title-row">
+            <div>
+              <p class="eyebrow">07 / THE SUMMONED HEROES</p>
+              <h3 id="valoria-heroes-title">Symbols of National Strength</h3>
+            </div>
+            <span class="section-mark" aria-hidden="true">V</span>
+          </div>
+          <p>
+            Valoria views the summoned heroes as powerful symbols of national
+            strength and prestige. It expects them to contribute to its
+            victories and sees their presence as an opportunity to strengthen
+            the kingdom's position.
+          </p>
+        </section>
+
+        <section
+          class="kingdom-section people-section"
+          aria-labelledby="valoria-people-title"
+        >
+          <div class="section-title-row">
+            <div>
+              <p class="eyebrow">08 / IMPORTANT PEOPLE</p>
+              <h3 id="valoria-people-title">Figures of Valoria</h3>
+            </div>
+            <span class="section-mark" aria-hidden="true">VI</span>
+          </div>
+          <p class="section-lead">
+            The ruler, the kingdom's handler and the figures whose loyalties or
+            ambitions may shape the heroes' time in Valoria.
+          </p>
+          <div class="npc-grid">
+            <article class="npc-card">
+              <img
+                src="../sec/images/characters/rulers/Aldric.png"
+                alt="King Aldric Vael"
+                loading="lazy"
+              />
+              <div class="npc-copy">
+                <span class="role-label">KING</span>
+                <h4>King Aldric Vael</h4>
+                <p>The polished, image-conscious ruler of Valoria.</p>
+              </div>
+            </article>
+            <article class="npc-card">
+              <img
+                src="../sec/images/characters/NPCs/Roderic_neutral.png"
+                alt="Captain Roderic Thorne"
+                loading="lazy"
+              />
+              <div class="npc-copy">
+                <span class="role-label">HANDLER · SOLDIER</span>
+                <h4>Captain Roderic Thorne</h4>
+                <p>A blunt and loyal soldier who serves as handler.</p>
+              </div>
+            </article>
+            <article class="npc-card">
+              <img
+                src="../sec/images/characters/NPCs/Dorian_neutral.png"
+                alt="Dorian Quill"
+                loading="lazy"
+              />
+              <div class="npc-copy">
+                <span class="role-label">ARCHIVIST</span>
+                <h4>Dorian Quill</h4>
+                <p>A nervous but honest archivist who notices missing pages.</p>
+              </div>
+            </article>
+            <article class="npc-card">
+              <img
+                src="../sec/images/characters/NPCs/Cassian_neutral.png"
+                alt="Prince Cassian Vael"
+                loading="lazy"
+              />
+              <div class="npc-copy">
+                <span class="role-label">RIVAL</span>
+                <h4>Prince Cassian Vael</h4>
+                <p>A proud rival.</p>
+              </div>
+            </article>
+            <article class="npc-card">
+              <img
+                src="../sec/images/characters/npcs/Seraphine_neutral.png"
+                alt="Seraphine Marlow"
+                loading="lazy"
+              />
+              <div class="npc-copy">
+                <span class="role-label">COURT MAGE</span>
+                <h4>Seraphine Marlow</h4>
+                <p>
+                  A cool and calculating court mage responsible for the
+                  summoning, who suspects something was flawed.
+                </p>
+              </div>
+            </article>
+          </div>
+        </section>
+      </article>
+
+      <!-- SYLVARIS -->
+      <article
+        class="kingdom-panel sylvaris-theme"
+        id="panel-sylvaris"
+        role="tabpanel"
+        aria-labelledby="tab-sylvaris"
+        tabindex="0"
+        data-panel="sylvaris"
+        hidden
+      >
+        <header class="kingdom-panel-header">
+          <div class="kingdom-panel-heading">
+            <p class="eyebrow">THE ELVEN KINGDOM</p>
+            <h2>Sylvaris</h2>
+            <p class="kingdom-motto">Memory. Patience. Quiet Resolve.</p>
+          </div>
+          <div class="kingdom-identity">
+            <span class="identity-label">PEOPLE</span><strong>Elves</strong
+            ><span class="identity-divider"></span
+            ><span class="identity-label">CAPITAL</span
+            ><strong>Aelindor</strong>
+          </div>
+        </header>
+        <section
+          class="kingdom-section kingdom-overview"
+          aria-labelledby="sylvaris-overview-title"
+        >
+          <div class="overview-copy">
+            <p class="eyebrow">01 / KINGDOM OVERVIEW</p>
+            <h3 id="sylvaris-overview-title">A Realm of Long Memories</h3>
+            <p>
+              Sylvaris is old, patient and deeply connected to its history. Its
+              people carry long memories, and beneath their composed exterior
+              lies a quiet fear shaped by what they remember.
+            </p>
+            <p>
+              Silver, deep green and living wood express the kingdom's identity.
+              Its outward composure sits alongside the weight of its past.
+            </p>
+          </div>
+          <figure class="kingdom-map-frame">
+            <figcaption>
+              <span>THE REALM OF SYLVARIS</span><span>02 / MAP</span>
+            </figcaption>
+            <img
+              src="../sec/images/maps/sylvaris-map.png"
+              alt="Map of Sylvaris"
+              loading="lazy"
+            />
+          </figure>
+        </section>
+        <section
+          class="kingdom-section"
+          aria-labelledby="sylvaris-settlements-title"
+        >
+          <div class="section-title-row">
+            <div>
+              <p class="eyebrow">03 / SETTLEMENTS</p>
+              <h3 id="sylvaris-settlements-title">Capital and Major Cities</h3>
+            </div>
+            <span class="section-mark" aria-hidden="true">I</span>
+          </div>
+          <p class="section-lead">
+            The principal named settlements and places within Sylvaris.
+          </p>
+          <div class="settlement-list">
+            <span class="settlement-chip capital-chip"
+              ><small>CAPITAL</small>Aelindor</span
+            ><span class="settlement-chip">Mistfall</span
+            ><span class="settlement-chip">Whispering Wood</span
+            ><span class="settlement-chip">Moonmere</span
+            ><span class="settlement-chip">Silverstrand</span
+            ><span class="settlement-chip">Thornroot</span
+            ><span class="settlement-chip">Greenward</span
+            ><span class="settlement-chip">Ghostbark</span>
+          </div>
+        </section>
+        <section
+          class="kingdom-section ruler-section"
+          aria-labelledby="sylvaris-government-title"
+        >
+          <div class="section-title-row">
+            <div>
+              <p class="eyebrow">04 / RULER AND GOVERNMENT</p>
+              <h3 id="sylvaris-government-title">The Queen of Sylvaris</h3>
+            </div>
+            <span class="section-mark" aria-hidden="true">II</span>
+          </div>
+          <div class="ruler-feature">
+            <img
+              src="../sec/images/characters/rulers/Aelindra.png"
+              alt="Queen Aelindra"
+              loading="lazy"
+            />
+            <div>
+              <span class="role-label">QUEEN OF SYLVARIS</span>
+              <h4>Queen Aelindra</h4>
+              <p>
+                Sylvaris is ruled by Queen Aelindra, a serene ruler who carries
+                an old, quiet fear. The kingdom's patient and composed character
+                is reflected in the way it approaches unfamiliar circumstances.
+              </p>
+            </div>
+          </div>
+        </section>
+        <section
+          class="kingdom-section"
+          aria-labelledby="sylvaris-culture-title"
+        >
+          <div class="section-title-row">
+            <div>
+              <p class="eyebrow">05 / CULTURE AND DAILY LIFE</p>
+              <h3 id="sylvaris-culture-title">Customs and Daily Life</h3>
+            </div>
+            <span class="section-mark" aria-hidden="true">III</span>
+          </div>
+          <div class="culture-layout">
+            <div class="culture-copy">
+              <p>
+                Fruit and carefully observed tea rituals are important elements
+                of Sylvaris's culture. Guest-right shapes how visitors are
+                received, while subtle social pressure influences how they are
+                treated.
+              </p>
+              <p>
+                Patience, long memory and composure are woven into the kingdom's
+                social character.
+              </p>
+            </div>
+            <div class="culture-note">
+              <span class="note-symbol" aria-hidden="true">✦</span
+              ><span class="note-label">CUSTOMS</span
+              ><strong>Fruit · Tea rituals · Guest-right</strong
+              ><span class="note-caption"
+                >Important elements of Sylvan culture</span
+              >
+            </div>
+          </div>
+        </section>
+        <section
+          class="kingdom-section economy-section"
+          aria-labelledby="sylvaris-economy-title"
+        >
+          <div class="section-title-row">
+            <div>
+              <p class="eyebrow">06 / ECONOMY AND CURRENCY</p>
+              <h3 id="sylvaris-economy-title">Silver-leaf Tokens</h3>
+            </div>
+            <span class="section-mark" aria-hidden="true">IV</span>
+          </div>
+          <p class="section-lead">
+            Sylvaris uses silver-leaf tokens as its established currency.
+          </p>
+          <div class="currency-display">
+            <span class="currency-symbol" aria-hidden="true">❧</span>
+            <div>
+              <span class="identity-label">CURRENCY</span
+              ><strong>Silver-leaf tokens</strong>
+            </div>
+          </div>
+        </section>
+        <section
+          class="kingdom-section heroes-section"
+          aria-labelledby="sylvaris-heroes-title"
+        >
+          <div class="section-title-row">
+            <div>
+              <p class="eyebrow">07 / THE SUMMONED HEROES</p>
+              <h3 id="sylvaris-heroes-title">
+                Potential Approached with Caution
+              </h3>
+            </div>
+            <span class="section-mark" aria-hidden="true">V</span>
+          </div>
+          <p>
+            Sylvaris approaches the heroes with patience and careful
+            consideration. It values their potential but remains cautious about
+            their presence and the consequences they may bring.
+          </p>
+        </section>
+        <section
+          class="kingdom-section people-section"
+          aria-labelledby="sylvaris-people-title"
+        >
+          <div class="section-title-row">
+            <div>
+              <p class="eyebrow">08 / IMPORTANT PEOPLE</p>
+              <h3 id="sylvaris-people-title">Figures of Sylvaris</h3>
+            </div>
+            <span class="section-mark" aria-hidden="true">VI</span>
+          </div>
+          <p class="section-lead">
+            The queen, the heroes' handler and other notable figures of the
+            elven kingdom.
+          </p>
+          <div class="npc-grid">
+            <article class="npc-card">
+              <img
+                src="../sec/images/characters/rulers/Aelindra.png"
+                alt="Queen Aelindra"
+                loading="lazy"
+              />
+              <div class="npc-copy">
+                <span class="role-label">QUEEN</span>
+                <h4>Queen Aelindra</h4>
+                <p>A serene ruler carrying an old, quiet fear.</p>
+              </div>
+            </article>
+            <article class="npc-card">
+              <img
+                src="../sec/images/characters/NPCs/Thalen_neutral.png"
+                alt="Thalen"
+                loading="lazy"
+              />
+              <div class="npc-copy">
+                <span class="role-label">HANDLER · LOREMASTER</span>
+                <h4>Thalen</h4>
+                <p>A dry-humoured loremaster who serves as handler.</p>
+              </div>
+            </article>
+            <article class="npc-card">
+              <img
+                src="../sec/images/characters/NPCs/Lirael_neutral.png"
+                alt="Lirael"
+                loading="lazy"
+              />
+              <div class="npc-copy">
+                <span class="role-label">GUIDE · POTENTIAL ALLY</span>
+                <h4>Lirael</h4>
+                <p>A bright young guide and potential ally.</p>
+              </div>
+            </article>
+            <article class="npc-card">
+              <img
+                src="../sec/images/characters/NPCs/Caelith_neutral.png"
+                alt="Lord Caelith"
+                loading="lazy"
+              />
+              <div class="npc-copy">
+                <span class="role-label">COUNCILLOR · POTENTIAL RIVAL</span>
+                <h4>Lord Caelith</h4>
+                <p>
+                  A cold councillor who wants to control the heroes and may
+                  become a rival.
+                </p>
+              </div>
+            </article>
+            <article class="npc-card">
+              <img
+                src="../sec/images/characters/NPCs/Oren_neutral.png"
+                alt="Oren"
+                loading="lazy"
+              />
+              <div class="npc-copy">
+                <span class="role-label">GARDENER</span>
+                <h4>Oren</h4>
+                <p>An ancient gardener at Moonmere who speaks in riddles.</p>
+              </div>
+            </article>
+          </div>
+        </section>
+      </article>
+
+      <!-- KHARDUN -->
+      <article
+        class="kingdom-panel khardun-theme"
+        id="panel-khardun"
+        role="tabpanel"
+        aria-labelledby="tab-khardun"
+        tabindex="0"
+        data-panel="khardun"
+        hidden
+      >
+        <header class="kingdom-panel-header">
+          <div class="kingdom-panel-heading">
+            <p class="eyebrow">THE DWARVEN KINGDOM</p>
+            <h2>Khardun</h2>
+            <p class="kingdom-motto">Craft. Trade. Practical Strength.</p>
+          </div>
+          <div class="kingdom-identity">
+            <span class="identity-label">PEOPLE</span><strong>Dwarves</strong
+            ><span class="identity-divider"></span
+            ><span class="identity-label">CAPITAL</span
+            ><strong>Kharn Deep</strong>
+          </div>
+        </header>
+        <section
+          class="kingdom-section kingdom-overview"
+          aria-labelledby="khardun-overview-title"
+        >
+          <div class="overview-copy">
+            <p class="eyebrow">01 / KINGDOM OVERVIEW</p>
+            <h3 id="khardun-overview-title">A Kingdom of Craft and Trade</h3>
+            <p>
+              Khardun is blunt, practical and built around craftsmanship and
+              trade. Its people value useful work, tangible results and
+              straightforward dealings over elaborate appearances.
+            </p>
+            <p>
+              Forge orange, iron grey and carved stone define its visual
+              identity, reflecting a kingdom whose character is grounded in
+              practical skill and the value of what can be made.
+            </p>
+          </div>
+          <figure class="kingdom-map-frame">
+            <figcaption>
+              <span>THE REALM OF KHARDUN</span><span>02 / MAP</span>
+            </figcaption>
+            <img
+              src="../sec/images/maps/khardun-map.png"
+              alt="Map of Khardun"
+              loading="lazy"
+            />
+          </figure>
+        </section>
+        <section
+          class="kingdom-section"
+          aria-labelledby="khardun-settlements-title"
+        >
+          <div class="section-title-row">
+            <div>
+              <p class="eyebrow">03 / SETTLEMENTS</p>
+              <h3 id="khardun-settlements-title">Capital and Major Cities</h3>
+            </div>
+            <span class="section-mark" aria-hidden="true">I</span>
+          </div>
+          <p class="section-lead">
+            The named settlements and strongholds of Khardun.
+          </p>
+          <div class="settlement-list">
+            <span class="settlement-chip capital-chip"
+              ><small>CAPITAL</small>Kharn Deep</span
+            ><span class="settlement-chip">Emberdeep</span
+            ><span class="settlement-chip">Stonegate</span
+            ><span class="settlement-chip">Anvilrest</span
+            ><span class="settlement-chip">Runehold</span
+            ><span class="settlement-chip">Highwatch</span
+            ><span class="settlement-chip">Cinderpass</span>
+          </div>
+        </section>
+        <section
+          class="kingdom-section ruler-section"
+          aria-labelledby="khardun-government-title"
+        >
+          <div class="section-title-row">
+            <div>
+              <p class="eyebrow">04 / RULER AND GOVERNMENT</p>
+              <h3 id="khardun-government-title">The King of Khardun</h3>
+            </div>
+            <span class="section-mark" aria-hidden="true">II</span>
+          </div>
+          <div class="ruler-feature">
+            <img
+              src="../sec/images/characters/rulers/Borgrim.png"
+              alt="King Borgrim Stoneward"
+              loading="lazy"
+            />
+            <div>
+              <span class="role-label">KING OF KHARDUN</span>
+              <h4>King Borgrim Stoneward</h4>
+              <p>
+                Khardun is ruled by King Borgrim Stoneward, a blunt and
+                practical monarch. The kingdom's straightforward character
+                places value on useful work, tangible results and direct
+                dealings.
+              </p>
+            </div>
+          </div>
+        </section>
+        <section
+          class="kingdom-section"
+          aria-labelledby="khardun-culture-title"
+        >
+          <div class="section-title-row">
+            <div>
+              <p class="eyebrow">05 / CULTURE AND DAILY LIFE</p>
+              <h3 id="khardun-culture-title">Customs and Daily Life</h3>
+            </div>
+            <span class="section-mark" aria-hidden="true">III</span>
+          </div>
+          <div class="culture-layout">
+            <div class="culture-copy">
+              <p>
+                Craftsmanship, practical skill and trade are central to
+                Khardun's identity. Its people favour useful work and
+                straightforward dealings over elaborate appearances.
+              </p>
+              <p>Hearty stews are common in Khardun's food culture.</p>
+            </div>
+            <div class="culture-note">
+              <span class="note-symbol" aria-hidden="true">✦</span
+              ><span class="note-label">AT THE TABLE</span
+              ><strong>Hearty stews</strong
+              ><span class="note-caption"
+                >A common part of Khardun's food culture</span
+              >
+            </div>
+          </div>
+        </section>
+        <section
+          class="kingdom-section economy-section"
+          aria-labelledby="khardun-economy-title"
+        >
+          <div class="section-title-row">
+            <div>
+              <p class="eyebrow">06 / ECONOMY AND CURRENCY</p>
+              <h3 id="khardun-economy-title">Iron Ingots</h3>
+            </div>
+            <span class="section-mark" aria-hidden="true">IV</span>
+          </div>
+          <p class="section-lead">
+            Craftsmanship and trade are central to Khardun's economic identity.
+            Its established currency is iron ingots.
+          </p>
+          <div class="currency-display">
+            <span class="currency-symbol" aria-hidden="true">◆</span>
+            <div>
+              <span class="identity-label">CURRENCY</span
+              ><strong>Iron ingots</strong>
+            </div>
+          </div>
+        </section>
+        <section
+          class="kingdom-section heroes-section"
+          aria-labelledby="khardun-heroes-title"
+        >
+          <div class="section-title-row">
+            <div>
+              <p class="eyebrow">07 / THE SUMMONED HEROES</p>
+              <h3 id="khardun-heroes-title">Valued for What They Can Do</h3>
+            </div>
+            <span class="section-mark" aria-hidden="true">V</span>
+          </div>
+          <p>
+            Khardun approaches the heroes as valuable assets and potential
+            contractors. It is interested in what they can accomplish and is
+            willing to give them room to experiment and tinker.
+          </p>
+        </section>
+        <section
+          class="kingdom-section people-section"
+          aria-labelledby="khardun-people-title"
+        >
+          <div class="section-title-row">
+            <div>
+              <p class="eyebrow">08 / IMPORTANT PEOPLE</p>
+              <h3 id="khardun-people-title">Figures of Khardun</h3>
+            </div>
+            <span class="section-mark" aria-hidden="true">VI</span>
+          </div>
+          <p class="section-lead">
+            The king, the forge-master who serves as handler and other notable
+            figures of the dwarven kingdom.
+          </p>
+          <div class="npc-grid">
+            <article class="npc-card">
+              <img
+                src="../sec/images/characters/rulers/Borgrim.png"
+                alt="King Borgrim Stoneward"
+                loading="lazy"
+              />
+              <div class="npc-copy">
+                <span class="role-label">KING</span>
+                <h4>King Borgrim Stoneward</h4>
+                <p>A blunt and practical ruler.</p>
+              </div>
+            </article>
+            <article class="npc-card">
+              <img
+                src="../sec/images/characters/NPCs/Brunhild_neutral.png"
+                alt="Brunhild Anvilgrip"
+                loading="lazy"
+              />
+              <div class="npc-copy">
+                <span class="role-label">HANDLER · FORGE-MASTER</span>
+                <h4>Brunhild Anvilgrip</h4>
+                <p>A no-nonsense forge-master who serves as handler.</p>
+              </div>
+            </article>
+            <article class="npc-card">
+              <img
+                src="../sec/images/characters/NPCs/Dagna_neutral.png"
+                alt="Dagna Ironbraid"
+                loading="lazy"
+              />
+              <div class="npc-copy">
+                <span class="role-label">SMITH · POTENTIAL ALLY</span>
+                <h4>Dagna Ironbraid</h4>
+                <p>An excitable smith and potential ally.</p>
+              </div>
+            </article>
+            <article class="npc-card">
+              <img
+                src="../sec/images/characters/NPCs/Thane_neutral.png"
+                alt="Thane Hrolf Deepdelver"
+                loading="lazy"
+              />
+              <div class="npc-copy">
+                <span class="role-label">THANE · POTENTIAL RIVAL</span>
+                <h4>Thane Hrolf Deepdelver</h4>
+                <p>An impatient hardliner who may become a rival.</p>
+              </div>
+            </article>
+            <article class="npc-card">
+              <img
+                src="../sec/images/characters/NPCs/Torvald_neutral.png"
+                alt="Torvald"
+                loading="lazy"
+              />
+              <div class="npc-copy">
+                <span class="role-label">ARCHIVE KEEPER</span>
+                <h4>Torvald</h4>
+                <p>A silent keeper of the archive who carves.</p>
+              </div>
+            </article>
+          </div>
+        </section>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-brand-panel">
+          <img
+            class="footer-emblem"
+            src="../sec/images/branding/site-emblem.png"
+            alt=""
+          />
+          <div class="footer-brand-copy">
+            <a class="wordmark footer-wordmark" href="../index.html"
+              ><span class="wordmark-main">THE WEAK SKILL</span
+              ><span class="wordmark-sub">THAT BROKE THE WORLD</span></a
+            >
+            <p>The world's fate rests on the skill nobody wanted.</p>
+          </div>
+        </div>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="../index.html">Home</a><a href="world.html">The World</a
+          ><a href="kingdoms.html">Kingdoms</a><a href="skills.html">Skills</a
+          ><a href="characters.html">Characters</a><a href="lore.html">Lore</a>
+        </nav>
+        <section class="footer-community-panel">
+          <div class="footer-community-copy">
+            <p class="eyebrow">JOIN THE OOC COMMUNITY</p>
+            <h2>Be part of the conversation.</h2>
+            <p>
+              Join Roronoa's OOC WhatsApp group to connect with the community.
+            </p>
+          </div>
+          <a
+            class="whatsapp-placeholder"
+            href="https://chat.whatsapp.com/EICL2CBMGOLLWfo0CuFRDG?s=cl&amp;p=a&amp;iam=2"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Join the WhatsApp Group <span aria-hidden="true">↗</span></a
+          >
+        </section>
+        <div class="footer-bottom">
+          <span>Created by <strong>Roronoa</strong></span
+          ><span
+            >© <span id="copyright-year"></span> The Weak Skill That Broke the
+            World. All rights reserved.</span
+          >
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Kingdom selector: explicit panel visibility plus delegated click handling.
+      (() => {
+        const initialiseKingdomTabs = () => {
+          const selector = document.querySelector(".kingdom-selector");
+          const tabs = Array.from(document.querySelectorAll(".kingdom-choice"));
+          const panels = Array.from(
+            document.querySelectorAll(".kingdom-panel"),
+          );
+          const selectedName = document.getElementById("selected-kingdom-name");
+
+          if (!selector || !tabs.length || !panels.length) return;
+
+          const selectKingdom = (name, moveFocus = false) => {
+            const activeTab = tabs.find((tab) => tab.dataset.kingdom === name);
+            const activePanel = panels.find(
+              (panel) => panel.dataset.panel === name,
+            );
+            if (!activeTab || !activePanel) return;
+
+            tabs.forEach((tab) => {
+              const active = tab === activeTab;
+              tab.classList.toggle("is-active", active);
+              tab.setAttribute("aria-selected", active ? "true" : "false");
+              tab.tabIndex = active ? 0 : -1;
+            });
+
+            panels.forEach((panel) => {
+              const active = panel === activePanel;
+              panel.hidden = !active;
+              panel.classList.toggle("is-visible", active);
+            });
+
+            if (selectedName) {
+              const label = activeTab.querySelector(".choice-name");
+              selectedName.textContent = label
+                ? label.textContent.trim()
+                : name;
+            }
+
+            if (moveFocus) activeTab.focus();
+          };
+
+          // Event delegation ensures taps on image/text inside a card also work.
+          selector.addEventListener("click", (event) => {
+            const tab = event.target.closest(".kingdom-choice");
+            if (!tab || !selector.contains(tab)) return;
+            selectKingdom(tab.dataset.kingdom);
+          });
+
+          tabs.forEach((tab, index) => {
+            tab.addEventListener("keydown", (event) => {
+              let next = index;
+              if (event.key === "ArrowRight" || event.key === "ArrowDown")
+                next = (index + 1) % tabs.length;
+              else if (event.key === "ArrowLeft" || event.key === "ArrowUp")
+                next = (index - 1 + tabs.length) % tabs.length;
+              else if (event.key === "Home") next = 0;
+              else if (event.key === "End") next = tabs.length - 1;
+              else return;
+              event.preventDefault();
+              selectKingdom(tabs[next].dataset.kingdom, true);
+            });
+          });
+
+          // Ensure initial state is synchronised even if browser restores the page.
+          const initiallySelected =
+            tabs.find((tab) => tab.getAttribute("aria-selected") === "true") ||
+            tabs[0];
+          selectKingdom(initiallySelected.dataset.kingdom);
+        };
+
+        if (document.readyState === "loading") {
+          document.addEventListener("DOMContentLoaded", initialiseKingdomTabs, {
+            once: true,
+          });
+        } else {
+          initialiseKingdomTabs();
+        }
+      })();
+
+      // Give missing artwork a clear, editable path label instead of a broken-image icon.
+      (() => {
+        const initialiseImageFallbacks = () => {
+          document
+            .querySelectorAll('img[src^="../sec/images/"]')
+            .forEach((image) => {
+              const showPlaceholder = () => {
+                if (image.dataset.placeholderShown) return;
+                image.dataset.placeholderShown = "true";
+                const placeholder = document.createElement("div");
+                placeholder.className = "asset-placeholder";
+                placeholder.setAttribute("role", "img");
+                placeholder.setAttribute(
+                  "aria-label",
+                  `Image placeholder: ${image.getAttribute("src")}`,
+                );
+                const label = document.createElement("span");
+                label.textContent = "IMAGE NOT FOUND";
+                const path = document.createElement("code");
+                path.textContent = image.getAttribute("src");
+                placeholder.append(label, path);
+                image.replaceWith(placeholder);
+              };
+              image.addEventListener("error", showPlaceholder, { once: true });
+              if (image.complete && image.naturalWidth === 0) showPlaceholder();
+            });
+        };
+
+        if (document.readyState === "loading") {
+          document.addEventListener(
+            "DOMContentLoaded",
+            initialiseImageFallbacks,
+            { once: true },
+          );
+        } else {
+          initialiseImageFallbacks();
+        }
+      })();
+    </script>
+  </body>
+</html>

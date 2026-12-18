@@ -1,0 +1,489 @@
+/* WORLD PAGE STYLES — uses the shared site palette, typography and navigation. */
+
+/* Shared reveal-card behaviour (normally supplied by the homepage stylesheet). */
+.reveal-card {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border: 1px solid rgba(197, 164, 93, 0.24);
+  background: var(--midnight);
+  cursor: pointer;
+  outline: none;
+}
+.reveal-card > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition:
+    transform 0.55s ease,
+    filter 0.35s ease;
+}
+.reveal-card:hover > img,
+.reveal-card:focus-visible > img,
+.reveal-card.is-open > img {
+  transform: scale(1.055);
+}
+.reveal-card:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 4px;
+}
+.card-shade {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  background: linear-gradient(
+    0deg,
+    rgba(7, 11, 18, 0.94),
+    rgba(7, 11, 18, 0.04) 72%
+  );
+  transition: background 0.3s;
+  pointer-events: none;
+}
+.card-default,
+.card-reveal {
+  position: absolute;
+  z-index: 2;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  padding: 20px;
+  pointer-events: none;
+}
+.card-default {
+  transition:
+    opacity 0.25s ease,
+    transform 0.25s ease;
+}
+.card-reveal {
+  opacity: 0;
+  transform: translateY(12px);
+  transition:
+    opacity 0.3s ease,
+    transform 0.3s ease;
+}
+.reveal-card:hover .card-default,
+.reveal-card:focus-visible .card-default,
+.reveal-card.is-open .card-default {
+  opacity: 0;
+  transform: translateY(8px);
+}
+.reveal-card:hover .card-reveal,
+.reveal-card:focus-visible .card-reveal,
+.reveal-card.is-open .card-reveal {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.world-hero {
+  position: relative;
+  display: grid;
+  min-height: min(690px, 82svh);
+  place-items: center;
+  overflow: hidden;
+  background:
+    radial-gradient(
+      ellipse at 50% 45%,
+      rgba(48, 67, 87, 0.48),
+      transparent 55%
+    ),
+    linear-gradient(135deg, #17243a 0%, #101722 52%, #0b111b 100%);
+}
+.world-hero::before,
+.world-hero::after {
+  position: absolute;
+  content: "";
+  pointer-events: none;
+}
+.world-hero::before {
+  inset: 12% 7%;
+  border: 1px solid rgba(197, 164, 93, 0.13);
+  transform: skewY(-7deg);
+}
+.world-hero::after {
+  inset: 18% 12%;
+  border-top: 1px solid rgba(197, 164, 93, 0.18);
+  border-bottom: 1px solid rgba(197, 164, 93, 0.1);
+}
+.world-hero-shade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(8, 13, 21, 0.58),
+    rgba(8, 13, 21, 0.12) 45%,
+    rgba(8, 13, 21, 0.7)
+  );
+}
+.world-hero-content {
+  position: relative;
+  z-index: 1;
+  width: min(820px, calc(100% - 40px));
+  padding: 130px 0 70px;
+  text-align: center;
+}
+.world-hero-content h1 {
+  margin: 0;
+  color: var(--ivory);
+  font-size: clamp(3.1rem, 8vw, 6.2rem);
+  letter-spacing: 0.08em;
+  text-shadow: 0 4px 25px rgba(0, 0, 0, 0.5);
+}
+.world-hero-content .eyebrow {
+  margin-bottom: 22px;
+}
+.world-hero-content .ornament {
+  margin: 22px 0 12px;
+}
+.world-hero-content > p:not(.eyebrow) {
+  max-width: 640px;
+  margin: 0 auto 28px;
+  color: #d4d0c6;
+  font-family: var(--serif);
+  font-size: clamp(1rem, 2vw, 1.22rem);
+}
+.world-introduction {
+  padding-block: 78px 88px;
+}
+.world-introduction .section-heading {
+  margin-bottom: 22px;
+}
+.world-intro-copy {
+  max-width: 850px;
+  margin: 0 auto;
+  color: #c9c7c0;
+  font-size: 0.98rem;
+  line-height: 1.9;
+  text-align: center;
+}
+.world-map-section {
+  padding-top: 88px;
+  padding-bottom: 94px;
+}
+.world-map-section .section-heading {
+  margin-bottom: 34px;
+}
+.world-map-section .section-heading > p:not(.eyebrow) {
+  color: var(--muted);
+}
+.world-map-frame {
+  width: min(1160px, 100%);
+  margin: 0 auto;
+  padding: clamp(7px, 1.2vw, 14px);
+  border: 1px solid rgba(197, 164, 93, 0.42);
+  background: rgba(7, 13, 22, 0.52);
+  box-shadow: 0 22px 55px rgba(0, 0, 0, 0.25);
+}
+.world-map-frame img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+.regions-section {
+  padding-top: 100px;
+  padding-bottom: 110px;
+}
+.regions-section > .section-heading {
+  margin-bottom: 68px;
+}
+.region-group {
+  margin-top: 62px;
+}
+.region-heading {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid rgba(197, 164, 93, 0.27);
+}
+.region-heading .region-index {
+  display: grid;
+  flex: 0 0 46px;
+  width: 46px;
+  height: 46px;
+  place-items: center;
+  border: 1px solid rgba(197, 164, 93, 0.55);
+  color: var(--gold);
+  font-family: var(--serif);
+  font-size: 1.05rem;
+}
+.region-heading .eyebrow {
+  margin: 0 0 3px;
+  font-size: 0.62rem;
+}
+.region-heading h3 {
+  margin: 0;
+  color: var(--ivory);
+  font-size: clamp(1.55rem, 3vw, 2rem);
+}
+.location-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+.location-card {
+  min-width: 0;
+  padding: 22px 22px 20px;
+  border: 1px solid rgba(197, 164, 93, 0.19);
+  background: linear-gradient(
+    145deg,
+    rgba(31, 47, 68, 0.72),
+    rgba(13, 21, 33, 0.78)
+  );
+  transition:
+    border-color 0.25s ease,
+    transform 0.25s ease,
+    background 0.25s ease;
+}
+.location-card:hover {
+  border-color: rgba(197, 164, 93, 0.55);
+  background: linear-gradient(
+    145deg,
+    rgba(39, 57, 79, 0.82),
+    rgba(13, 21, 33, 0.9)
+  );
+  transform: translateY(-3px);
+}
+.location-card h4 {
+  margin: 0 0 9px;
+  color: var(--gold);
+  font-family: var(--serif);
+  font-size: 1.02rem;
+  font-weight: 500;
+}
+.location-card p {
+  margin: 0;
+  color: #c9c7c0;
+  font-size: 0.82rem;
+  line-height: 1.75;
+}
+.location-card .location-atmosphere {
+  margin-top: 9px;
+  color: #afafa9;
+  font-style: italic;
+}
+.location-card-danger {
+  border-left: 2px solid rgba(151, 113, 144, 0.7);
+}
+.location-card-danger h4 {
+  color: #d0b4cf;
+}
+.river-group {
+  margin-top: 70px;
+}
+.river-feature {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 28px 30px;
+  border: 1px solid rgba(197, 164, 93, 0.3);
+  background: linear-gradient(
+    110deg,
+    rgba(26, 48, 68, 0.88),
+    rgba(14, 23, 35, 0.88)
+  );
+}
+.river-symbol {
+  display: grid;
+  flex: 0 0 62px;
+  width: 62px;
+  height: 62px;
+  place-items: center;
+  border: 1px solid rgba(197, 164, 93, 0.45);
+  color: #a9c4d5;
+  font-size: 2rem;
+}
+.river-feature h4 {
+  margin: 0 0 6px;
+  color: var(--gold);
+  font-family: var(--serif);
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+.river-feature p {
+  margin: 0;
+  color: #c9c7c0;
+  font-size: 0.88rem;
+}
+.bestiary-section {
+  padding-top: 100px;
+  padding-bottom: 115px;
+}
+.bestiary-section > .section-heading {
+  margin-bottom: 40px;
+}
+.bestiary-group {
+  width: min(var(--content), 100%);
+  margin: 54px auto 0;
+}
+.bestiary-group-heading {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 20px;
+  padding-bottom: 13px;
+  border-bottom: 1px solid rgba(197, 164, 93, 0.3);
+}
+.bestiary-group-heading h3 {
+  margin: 0;
+  color: var(--ivory);
+  font-size: clamp(1.2rem, 2.5vw, 1.55rem);
+}
+.bestiary-group-heading span {
+  color: var(--gold);
+  font-family: var(--serif);
+  font-size: 0.78rem;
+  letter-spacing: 0.12em;
+}
+.bestiary-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+.monster-card {
+  aspect-ratio: 3 / 2;
+  min-height: 0;
+}
+.monster-card > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.monster-card .card-default,
+.monster-card .card-reveal {
+  padding: 20px;
+}
+.monster-card .card-default h4,
+.monster-card .card-reveal h4 {
+  margin: 0 0 5px;
+  color: var(--ivory);
+  font-family: var(--serif);
+  font-size: 1.12rem;
+  font-weight: 500;
+}
+.monster-card .card-default span {
+  color: var(--gold);
+  font-size: 0.65rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.monster-card .card-reveal {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding-top: 54px;
+  background: linear-gradient(
+    0deg,
+    rgba(7, 11, 18, 0.97),
+    rgba(7, 11, 18, 0.78) 70%,
+    rgba(7, 11, 18, 0.05)
+  );
+}
+.monster-card .card-reveal p {
+  margin: 0;
+  color: #e0ded8;
+  font-size: 0.8rem;
+  line-height: 1.6;
+}
+.major-threat-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  max-width: 820px;
+}
+@media (max-width: 900px) {
+  .location-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .bestiary-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 700px) {
+  .world-hero {
+    min-height: 620px;
+    min-height: 82svh;
+  }
+  .world-hero-content {
+    padding-top: 110px;
+  }
+  .world-introduction {
+    padding-block: 66px;
+  }
+  .world-map-section {
+    padding-block: 70px;
+  }
+  .regions-section {
+    padding-block: 72px;
+  }
+  .regions-section > .section-heading {
+    margin-bottom: 48px;
+  }
+  .region-group {
+    margin-top: 48px;
+  }
+  .location-grid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  .location-card {
+    padding: 18px 19px;
+  }
+  .river-feature {
+    align-items: flex-start;
+    gap: 16px;
+    padding: 21px;
+  }
+  .river-symbol {
+    flex-basis: 48px;
+    width: 48px;
+    height: 48px;
+    font-size: 1.6rem;
+  }
+  .bestiary-section {
+    padding-block: 72px 82px;
+  }
+  .bestiary-grid {
+    gap: 12px;
+  }
+  .monster-card .card-default,
+  .monster-card .card-reveal {
+    padding: 14px;
+  }
+  .monster-card .card-reveal {
+    padding-top: 42px;
+  }
+  .monster-card .card-reveal p {
+    font-size: 0.73rem;
+  }
+}
+@media (max-width: 480px) {
+  .world-hero-content h1 {
+    font-size: 2.8rem;
+  }
+  .bestiary-grid,
+  .major-threat-grid {
+    grid-template-columns: 1fr;
+  }
+  .monster-card {
+    aspect-ratio: 3 / 2;
+  }
+  .monster-card .card-default h4,
+  .monster-card .card-reveal h4 {
+    font-size: 1rem;
+  }
+  .monster-card .card-reveal p {
+    font-size: 0.78rem;
+  }
+}
+.interaction-hint {
+  width: fit-content;
+  max-width: 100%;
+  margin: -20px auto 28px;
+  padding: 8px 16px;
+  border: 1px solid rgba(197, 164, 93, 0.28);
+  color: #d0cbbf;
+  background: rgba(9, 15, 24, 0.38);
+  font-size: 0.78rem;
+  line-height: 1.5;
+  text-align: center;
+}
